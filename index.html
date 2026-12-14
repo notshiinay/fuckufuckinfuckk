@@ -1,72 +1,81 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>shiinay</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I see you.</title>
+    <!-- Fonte simples estilo máquina de escrever / terminal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    body {
-      background-color: #000000;
-      color: #e5e5e5;
-      font-family: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 24px;
-      background-image: radial-gradient(circle at center, #140005 0%, #000000 70%);
-    }
+        body {
+            background-color: #000000;
+            color: #e0e0e0;
+            font-family: 'Courier Prime', 'Courier New', monospace;
+            height: 100vh;
+            width: 100vw;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            overflow: hidden;
+            user-select: none;
+        }
 
-    .frame {
-      border: 1px solid #262626;
-      padding: 8px;
-      background: #080808;
-      box-shadow: 0 0 28px rgba(255, 0, 51, 0.16);
-      margin-bottom: 24px;
-      max-width: 320px;
-      width: 100%;
-    }
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 24px;
+            padding: 20px;
+        }
 
-    .frame img {
-      display: block;
-      width: 100%;
-      height: auto;
-      filter: contrast(1.08) grayscale(20%);
-    }
+        .eye-gif {
+            max-width: 280px;
+            width: 100%;
+            height: auto;
+            display: block;
+            /* Mistura o fundo preto do GIF perfeitamente ao fundo da página */
+            mix-blend-mode: lighten;
+        }
 
-    h1 {
-      font-size: clamp(1.6rem, 4vw, 2.4rem);
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: #ffffff;
-      text-shadow: 0 0 18px rgba(255, 0, 51, 0.35);
-    }
+        .main-text {
+            font-size: 1.8rem;
+            letter-spacing: 5px;
+            font-weight: 400;
+            color: #ffffff;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.25);
+        }
 
-    .sub {
-      margin-top: 8px;
-      font-size: 0.85rem;
-      letter-spacing: 0.25em;
-      color: #666666;
-      text-transform: uppercase;
-    }
-  </style>
+        .sub-text {
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            color: #666666;
+            margin-top: 8px;
+        }
+
+        .sub-text span {
+            color: #9e1b1b; /* Detalhe sutil em vermelho escuro no nick */
+        }
+    </style>
 </head>
 <body>
-  <div class="frame">
-    <img src="https://i.pinimg.com/736x/18/ac/29/18ac29971d1ade519ea8e1a5e0ffee9c.jpg" alt="shiinay">
-  </div>
-  <h1>Pwned by shiinay</h1>
-  <p class="sub">// nothing left to see</p>
+
+    <div class="container">
+        <img src="https://i.pinimg.com/originals/a4/c5/9f/a4c59fbd349f91575cc0863a5e77f131.gif" alt="" class="eye-gif">
+        
+        <h1 class="main-text">I see you.</h1>
+        
+        <p class="sub-text">Pwned by <span>shiinay</span></p>
+    </div>
+
 </body>
 </html>
